@@ -84,6 +84,9 @@ autoxgboost:
   project: https://github.com/ja-thomas/autoxgboost
   refs: ["https://arxiv.org/abs/1807.03873v2"]
 
+baseline:
+  version: 'main'
+
 flaml:
   version: 'stable'
   description: |
